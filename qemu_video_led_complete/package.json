@@ -1,0 +1,12 @@
+{
+    "name": "qemu-video-led-complete",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+       "start": "node app.js"
+    },
+    "dependencies": {
+       "express": "^5.1.0",
+       "shelljs": "^0.10.0"
+    }
+}
